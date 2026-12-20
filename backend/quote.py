@@ -453,7 +453,7 @@ def retrieve_catalog_context(query: str, catalog_path: Optional[str | Path] = No
 def generate_quote_explanation(
     quote: dict[str, Any],
     groq_api_key: Optional[str] = None,
-    model: str = "llama-3.3-70b-versatile",
+    model: str = "openai/gpt-oss-120b",
     catalog_path: Optional[str | Path] = None,
 ) -> str:
     """
